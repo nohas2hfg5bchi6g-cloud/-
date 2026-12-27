@@ -1,27 +1,81 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>مشروع الخياطة</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مشروع الخياطة | تفصيل فساتين نسائية</title>
+<meta name="description" content="تفصيل وخياطة الفساتين النسائية بدقة وعناية. شاهدي نماذج من أعمالنا واطلبي عبر واتساب.">
+<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
 <style>
-body{margin:0;font-family:Tahoma,sans-serif;background:#faf6f2;color:#3b2f2f;text-align:center}
-header{background:#7b3f52;color:#fff;padding:40px 16px}
-main{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px}
-img{width:100%;border-radius:12px}
-a{display:inline-block;margin:16px;padding:12px 28px;background:#7b3f52;color:#fff;border-radius:30px;text-decoration:none}
+:root{--plum:#5e2a41;--rose:#b4647a;--bg:#f8f1f2;--card:#fff;--ink:#33212a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Tajawal,Tahoma,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;text-align:center}
+h1,h2{font-family:'El Messiri',Tahoma,serif;line-height:1.4}
+header{background:var(--plum);color:#fff;padding:56px 16px 48px;border-bottom:6px double var(--rose)}
+header h1{font-size:clamp(2rem,7vw,3.4rem)}
+header p{margin-bottom:20px}
+.btn{display:inline-block;padding:12px 28px;border-radius:30px;background:var(--plum);color:#fff;text-decoration:none;font-weight:700}
+header .btn{background:#fff;color:var(--plum)}
+main{max-width:1100px;margin:auto;padding:32px 12px}
+h2{color:var(--plum);margin-bottom:20px}
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:800px){.gallery{grid-template-columns:repeat(4,1fr);gap:18px}}
+figure,.custom{background:var(--card);border-radius:120px 120px 14px 14px;padding:6px}
+figure img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:114px 114px 8px 8px}
+figcaption{padding:8px 4px}
+figcaption span{display:block;font-weight:700;font-size:.95rem}
+figcaption a{color:var(--rose);font-size:.9rem}
+.custom{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:14px;padding:16px;border:2px dashed var(--rose)}
+.btn:hover{filter:brightness(1.1)}
+a:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+footer{background:var(--plum);color:#fff;padding:20px}
 </style>
 </head>
 <body>
-<header><h1>🧵 مشروع الخياطة</h1><p>أفضل خدمات التفصيل والخياطة بدقة وعناية</p></header>
-<main>
-<img src="photo_2_2026-12-27_21-02-03.jpg" alt="فستان عنابي منقط">
-<img src="photo_4_2026-12-27_21-02-03.jpg" alt="فستان أزرق بياقة دانتيل">
-<img src="photo_6_2026-12-27_21-02-03.jpg" alt="فستان مشجر مطرز">
-<img src="photo_1_2026-12-27_21-02-03.jpg" alt="فستان بني بأكمام منقوشة">
-<img src="photo_3_2026-12-27_21-02-03.jpg" alt="فستان أسود مورد">
-<img src="photo_7_2026-12-27_21-02-03.jpg" alt="فستان بنقشة النمر">
-<img src="photo_5_2026-12-27_21-02-03.jpg" alt="فستان لف بورود ذهبية">
+<header>
+  <h1>🧵 مشروع الخياطة</h1>
+  <p>تفصيل وخياطة بدقة وعناية، على مقاسكِ وذوقكِ</p>
+  <a class="btn" href="#works">شاهدي أعمالنا</a>
+</header>
+
+<main id="works">
+  <h2>من أعمالنا</h2>
+  <div class="gallery"></div>
 </main>
-<a href="https://wa.me/9640000000000">اطلبي عبر واتساب</a>
+
+<footer>مشروع الخياطة © <span id="year"></span></footer>
+
+<script>
+const PHONE = "9640000000000"; // ضعي رقم الواتساب الحقيقي هنا
+
+// [رقم الصورة, اسم الموديل]
+const dresses = [
+  [2,"فستان عنابي منقط"],
+  [4,"فستان أزرق بياقة دانتيل"],
+  [6,"فستان مشجر مطرز"],
+  [1,"فستان بني بأكمام منقوشة"],
+  [3,"فستان أسود مورد"],
+  [7,"فستان بنقشة النمر"],
+  [5,"فستان لف بورود ذهبية"]
+];
+
+const wa = text => `https://wa.me/${PHONE}?text=${encodeURIComponent(text)}`;
+
+document.querySelector(".gallery").innerHTML = dresses.map(([n, name]) => `
+  <figure>
+    <img src="photo_${n}_2026-12-27_21-02-03.jpg" alt="${name}" loading="lazy">
+    <figcaption>
+      <span>${name}</span>
+      <a href="${wa("مرحباً، أريد طلب: " + name)}">اطلبي هذا الموديل</a>
+    </figcaption>
+  </figure>`).join("") + `
+  <div class="custom">
+    <h2>عندكِ تصميم خاص؟</h2>
+    <a class="btn" href="${wa("مرحباً، أريد تفصيل تصميم خاص")}">راسلينا على واتساب</a>
+  </div>`;
+
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
 </body>
 </html>
