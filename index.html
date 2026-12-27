@@ -5,46 +5,90 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>مشروع الخياطة | تفصيل فساتين نسائية</title>
 <meta name="description" content="تفصيل وخياطة الفساتين النسائية بدقة وعناية. شاهدي نماذج من أعمالنا واطلبي عبر واتساب.">
-<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{--plum:#5e2a41;--rose:#b4647a;--bg:#f8f1f2;--card:#fff;--ink:#33212a}
+:root{color-scheme:light;--plum:#5e2a41;--rose:#b4647a;--bg:#faf4f5;--card:#fff;--ink:#33212a;--title:#5e2a41;--line:#ead6dc}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#1d1418;--card:#2a1d23;--ink:#f3e7eb;--title:#f0b9c9;--line:#47303a}}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
 body{font-family:Tajawal,Tahoma,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;text-align:center}
-h1,h2{font-family:'El Messiri',Tahoma,serif;line-height:1.4}
-header{background:var(--plum);color:#fff;padding:56px 16px 48px;border-bottom:6px double var(--rose)}
-header h1{font-size:clamp(2rem,7vw,3.4rem)}
-header p{margin-bottom:20px}
-.btn{display:inline-block;padding:12px 28px;border-radius:30px;background:var(--plum);color:#fff;text-decoration:none;font-weight:700}
-header .btn{background:#fff;color:var(--plum)}
-main{max-width:1100px;margin:auto;padding:32px 12px}
-h2{color:var(--plum);margin-bottom:20px}
-.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-@media(min-width:800px){.gallery{grid-template-columns:repeat(4,1fr);gap:18px}}
-figure,.custom{background:var(--card);border-radius:120px 120px 14px 14px;padding:6px}
-figure img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:114px 114px 8px 8px}
-figcaption{padding:8px 4px}
-figcaption span{display:block;font-weight:700;font-size:.95rem}
-figcaption a{color:var(--rose);font-size:.9rem}
-.custom{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:14px;padding:16px;border:2px dashed var(--rose)}
-.btn:hover{filter:brightness(1.1)}
-a:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
-footer{background:var(--plum);color:#fff;padding:20px}
+h1,h2,h3{font-family:'El Messiri',Tahoma,serif;line-height:1.4}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1100px,100% - 32px);margin-inline:auto}
+nav{position:sticky;top:0;z-index:5;background:var(--plum);color:#fff;border-bottom:1px solid var(--rose)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;min-height:60px;gap:12px}
+nav strong{font-family:'El Messiri',serif;font-size:1.25rem}
+nav ul{display:flex;gap:18px;list-style:none;font-weight:500}
+header{background:var(--plum);color:#fff;padding:56px 0 64px;border-bottom:6px double var(--rose)}
+header h1{font-size:clamp(2rem,6vw,3.2rem);margin-bottom:8px}
+header p{max-width:34em;margin:0 auto 24px;font-size:1.1rem}
+.actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.btn{display:inline-block;padding:10px 26px;border-radius:30px;border:2px solid var(--rose);background:var(--plum);color:#fff;font-weight:700}
+.btn.light{background:#fff;border-color:#fff;color:#5e2a41}
+.btn:hover{filter:brightness(1.12)}
+section{padding-top:56px}
+h2{color:var(--title);font-size:1.9rem;margin-bottom:24px}
+.gallery,.steps{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+figure,.custom{background:var(--card);border:1px solid var(--line);border-radius:999px 999px 16px 16px/180px 180px 16px 16px;padding:7px}
+figure{display:flex;flex-direction:column}
+.zoom{border:0;background:none;cursor:zoom-in}
+.zoom img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:999px 999px 8px 8px/172px 172px 8px 8px}
+figcaption{flex:1;display:flex;flex-direction:column;justify-content:space-between;align-items:center;gap:10px;padding:10px 4px 6px}
+figcaption h3{font-size:1rem}
+figcaption .btn{padding:5px 18px;font-size:.9rem}
+.custom{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:14px;padding:18px;border:2px dashed var(--rose)}
+.steps{grid-template-columns:1fr;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;margin:0 auto 8px;border-radius:50%;background:var(--plum);color:#fff;font-weight:700}
+footer{margin-top:64px;background:var(--plum);color:#fff;padding:24px}
+dialog{margin:auto;border:0;background:transparent;max-width:94vw;text-align:center}
+dialog::backdrop{background:rgb(30 10 20/.88)}
+dialog img{display:block;max-width:100%;max-height:80vh;border-radius:12px;margin-bottom:12px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+@media(min-width:800px){.gallery{grid-template-columns:repeat(4,1fr);gap:20px}.steps{grid-template-columns:repeat(3,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
+<nav>
+  <div class="wrap">
+    <strong>🧵 مشروع الخياطة</strong>
+    <ul><li><a href="#works">أعمالنا</a></li><li><a href="#order">طريقة الطلب</a></li></ul>
+  </div>
+</nav>
+
 <header>
-  <h1>🧵 مشروع الخياطة</h1>
-  <p>تفصيل وخياطة بدقة وعناية، على مقاسكِ وذوقكِ</p>
-  <a class="btn" href="#works">شاهدي أعمالنا</a>
+  <div class="wrap">
+    <h1>فستانكِ على مقاسكِ وذوقكِ</h1>
+    <p>تفصيل وخياطة الفساتين النسائية بدقة وعناية.</p>
+    <div class="actions">
+      <a class="btn light" href="#works">شاهدي أعمالنا</a>
+      <a class="btn" data-msg="مرحباً، أريد الاستفسار عن التفصيل">راسلينا على واتساب</a>
+    </div>
+  </div>
 </header>
 
-<main id="works">
-  <h2>من أعمالنا</h2>
-  <div class="gallery"></div>
+<main class="wrap">
+  <section id="works">
+    <h2>من أعمالنا</h2>
+    <div class="gallery"></div>
+  </section>
+  <section id="order">
+    <h2>كيف تطلبين؟</h2>
+    <ol class="steps">
+      <li><h3>اختاري الموديل</h3><p>من المعرض، أو أرسلي صورة تصميمكِ.</p></li>
+      <li><h3>أرسلي مقاساتكِ</h3><p>ونتفق على القماش والسعر وموعد التسليم.</p></li>
+      <li><h3>استلمي فستانكِ</h3><p>بعد خياطته حسب ما اتفقنا عليه.</p></li>
+    </ol>
+  </section>
 </main>
 
 <footer>مشروع الخياطة © <span id="year"></span></footer>
+
+<dialog aria-label="عرض الصورة">
+  <img src="data:," alt="">
+  <form method="dialog"><button class="btn light">إغلاق</button></form>
+</dialog>
 
 <script>
 const PHONE = "9640000000000"; // ضعي رقم الواتساب الحقيقي هنا
@@ -64,16 +108,35 @@ const wa = text => `https://wa.me/${PHONE}?text=${encodeURIComponent(text)}`;
 
 document.querySelector(".gallery").innerHTML = dresses.map(([n, name]) => `
   <figure>
-    <img src="photo_${n}_2026-12-27_21-02-03.jpg" alt="${name}" loading="lazy">
+    <button class="zoom" type="button" aria-label="تكبير صورة ${name}">
+      <img src="photo_${n}_2026-12-27_21-02-03.jpg" alt="${name}" loading="lazy">
+    </button>
     <figcaption>
-      <span>${name}</span>
-      <a href="${wa("مرحباً، أريد طلب: " + name)}">اطلبي هذا الموديل</a>
+      <h3>${name}</h3>
+      <a class="btn" data-msg="مرحباً، أريد طلب: ${name}">اطلبي هذا الموديل</a>
     </figcaption>
   </figure>`).join("") + `
   <div class="custom">
-    <h2>عندكِ تصميم خاص؟</h2>
-    <a class="btn" href="${wa("مرحباً، أريد تفصيل تصميم خاص")}">راسلينا على واتساب</a>
+    <h3>عندكِ تصميم خاص؟</h3>
+    <a class="btn" data-msg="مرحباً، أريد تفصيل تصميم خاص">أرسلي تصميمكِ</a>
   </div>`;
+
+document.querySelectorAll("[data-msg]").forEach(a => {
+  a.href = wa(a.dataset.msg);
+  a.target = "_blank";
+  a.rel = "noopener";
+});
+
+const box = document.querySelector("dialog");
+document.querySelectorAll(".zoom img").forEach(img => {
+  img.parentElement.onclick = () => {
+    const big = box.querySelector("img");
+    big.src = img.src;
+    big.alt = img.alt;
+    box.showModal();
+  };
+});
+box.onclick = e => { if (e.target === box) box.close(); };
 
 document.getElementById("year").textContent = new Date().getFullYear();
 </script>
