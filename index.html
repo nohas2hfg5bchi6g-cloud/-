@@ -2,27 +2,32 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>خياطة المسك | تفصيل فساتين نسائية على المقاس</title>
 <meta name="description" content="تفصيل وخياطة الفساتين النسائية على مقاسكِ. شاهدي أعمالنا واطلبي عبر واتساب.">
 <meta name="theme-color" content="#5e2a41">
 <meta property="og:type" content="website">
 <meta property="og:title" content="خياطة المسك | فستانكِ على مقاسكِ">
 <meta property="og:description" content="شاهدي أعمالنا واطلبي عبر واتساب.">
-<meta property="og:image" content="https://example.com/photo_2_2026-12-27_21-02-03.jpg">
+<!-- بعد النشر: ضعي رابط موقعكِ الحقيقي في الأسطر الثلاثة ثم احذفي علامتي التعليق
+<link rel="canonical" href="https://YOUR-SITE/">
+<meta property="og:url" content="https://YOUR-SITE/">
+<meta property="og:image" content="https://YOUR-SITE/photo_2_2026-12-27_21-02-03.jpg">
+-->
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧵</text></svg>">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;--plum:#5e2a41;--rose:#b4647a;--bg:#faf4f5;--card:#fff;--ink:#33212a;--title:#5e2a41;--line:#d9b9c3}
 @media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#1d1418;--card:#2a1d23;--ink:#f3e7eb;--title:#f0b9c9;--line:#5a3d49}}
 *{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
 html{scroll-behavior:smooth;scroll-padding-top:70px}
 body{font-family:Tajawal,Tahoma,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7}
 h1,h2,h3{font-family:'El Messiri',Tahoma,serif;line-height:1.4}
 a{color:inherit;text-decoration:none}
 .wrap{width:min(1100px,100% - 32px);margin-inline:auto}
-nav{position:sticky;top:0;z-index:5;background:var(--plum);color:#fff}
+nav{position:sticky;top:0;z-index:5;background:var(--plum);color:#fff;padding-top:env(safe-area-inset-top)}
 nav .wrap{display:flex;justify-content:space-between;align-items:center;min-height:60px;gap:8px}
 nav div div{display:flex;gap:16px}
 header{background:var(--plum);color:#fff;padding:24px 0 40px;border-bottom:6px double var(--rose)}
@@ -31,7 +36,7 @@ h1{font-size:clamp(2.1rem,6vw,3.6rem);margin-bottom:8px}
 header p{margin-bottom:22px;font-size:1.15rem}
 .arch{width:min(280px,72%);margin:auto;padding:8px;border:2px dashed #e7b4c2;border-radius:999px 999px 16px 16px}
 .arch img,.zoom img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:999px 999px 10px 10px}
-.actions{display:flex;flex-wrap:wrap;gap:12px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
 .btn{display:inline-block;padding:10px 24px;border-radius:30px;border:2px solid var(--rose);background:var(--plum);color:#fff;font:700 1rem Tajawal,Tahoma,sans-serif;cursor:pointer;text-align:center}
 .light{background:#fff;border-color:#fff;color:#5e2a41}
 section{padding-top:56px}
@@ -42,23 +47,29 @@ figure,.custom{display:flex;flex-direction:column;align-items:center;gap:8px}
 figcaption{flex:1;display:flex;flex-direction:column;justify-content:space-between;align-items:center;gap:8px}
 figcaption .btn{padding:5px 14px;font-size:.9rem}
 .custom{justify-content:center;border:2px dashed var(--rose);border-radius:999px 999px 16px 16px;padding:16px}
-.steps{display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:center;padding-inline-start:20px}
-form.card{max-width:620px;margin:auto;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.center{text-align:center;max-width:620px;margin:auto}
+ol.center{list-style-position:inside;margin-bottom:20px}
+form,details{max-width:620px;margin:0 auto 12px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+form details{margin:0}
+summary{font-weight:700;cursor:pointer}
 label{display:grid;gap:4px;font-weight:700;align-content:end}
-input,select,textarea{width:100%;padding:10px;font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:10px}
+input,select,textarea{width:100%;min-width:0;padding:10px;font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:10px}
 .full{grid-column:1/-1}
-footer{margin-top:56px;background:var(--plum);color:#fff;padding:24px 24px 90px;text-align:center}
-.float{position:fixed;inset-inline-end:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:4;background:#0b6b3a;border-color:#fff}
-dialog{margin:auto;border:0;background:transparent;max-width:94vw;text-align:center}
+#preview{width:90px;margin:auto;aspect-ratio:3/4;object-fit:cover;border-radius:999px 999px 8px 8px}
+footer{margin-top:56px;background:var(--plum);color:#fff;padding:24px 24px calc(90px + env(safe-area-inset-bottom));text-align:center}
+.float{position:fixed;inset-inline-end:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:4;background:#0b6b3a;border-color:#fff}
+dialog{margin:auto;border:0;background:transparent;max-width:94vw;color:#fff}
 dialog::backdrop{background:rgb(30 10 20/.9)}
-dialog img{display:block;max-width:100%;max-height:78vh;margin:0 auto 12px;border-radius:12px}
+dialog img{display:block;max-width:100%;max-height:72vh;margin:0 auto 12px;border-radius:12px;touch-action:pan-y pinch-zoom}
 :focus-visible{outline:3px solid var(--rose);outline-offset:3px}
-@media(min-width:800px){header .wrap{grid-template-columns:1.3fr 1fr}.gallery{grid-template-columns:repeat(4,1fr)}}
+nav :focus-visible,header :focus-visible,footer :focus-visible,dialog :focus-visible{outline-color:#ffd9e3}
+@media(min-width:800px){header .wrap{grid-template-columns:1.3fr 1fr}header .actions{justify-content:start}.gallery{grid-template-columns:repeat(4,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><strong>🧵 خياطة المسك</strong><div><a href="#works">أعمالنا</a><a href="#order">اطلبي الآن</a></div></div></nav>
+<nav><div class="wrap"><strong>🧵 خياطة المسك</strong><div><a href="#works">أعمالنا</a><a href="#order">اطلبي الآن</a><a href="#faq">أسئلة</a></div></div></nav>
 
 <header><div class="wrap">
   <div>
@@ -66,107 +77,173 @@ dialog img{display:block;max-width:100%;max-height:78vh;margin:0 auto 12px;borde
     <p>اختاري موديلاً أو أرسلي تصميمكِ، ونفصّله لكِ بدقة وعناية.</p>
     <div class="actions"><a class="btn light" href="#works">شاهدي أعمالنا</a><a class="btn" href="#order">جهّزي طلبكِ</a></div>
   </div>
-  <div class="arch"><img src="photo_2_2026-12-27_21-02-03.jpg" alt="فستان عنابي منقط من أعمالنا" width="600" height="800" sizes="280px" fetchpriority="high"></div>
+  <div class="arch"><img src="photo_2_2026-12-27_21-02-03.jpg" alt="فستان عنابي منقط من أعمالنا" width="600" height="800" fetchpriority="high"></div>
 </div></header>
 
 <main class="wrap">
 <section id="works">
-<h2>من أعمالنا</h2>
-<div class="gallery">
-  <figure>
-    <button class="zoom" type="button" aria-label="تكبير: فستان عنابي منقط"><img src="photo_2_2026-12-27_21-02-03.jpg" alt="فستان عنابي منقط" width="600" height="800" sizes="(min-width:800px) 250px, 46vw" loading="lazy" decoding="async"></button>
-    <figcaption><h3>فستان عنابي منقط</h3><a class="btn order" data-model="فستان عنابي منقط" href="https://wa.me/9640000000000?text=مرحباً، أريد طلب: فستان عنابي منقط" target="_blank" rel="noopener">اطلبي هذا الموديل</a></figcaption>
-  </figure>
-  <figure>
-    <button class="zoom" type="button" aria-label="تكبير: فستان أزرق بياقة دانتيل"><img src="photo_4_2026-12-27_21-02-03.jpg" alt="فستان أزرق بياقة دانتيل" width="600" height="800" sizes="(min-width:800px) 250px, 46vw" loading="lazy" decoding="async"></button>
-    <figcaption><h3>فستان أزرق بياقة دانتيل</h3><a class="btn order" data-model="فستان أزرق بياقة دانتيل" href="https://wa.me/9640000000000?text=مرحباً، أريد طلب: فستان أزرق بياقة دانتيل" target="_blank" rel="noopener">اطلبي هذا الموديل</a></figcaption>
-  </figure>
-  <figure>
-    <button class="zoom" type="button" aria-label="تكبير: فستان مشجر مطرز"><img src="photo_6_2026-12-27_21-02-03.jpg" alt="فستان مشجر مطرز" width="600" height="800" sizes="(min-width:800px) 250px, 46vw" loading="lazy" decoding="async"></button>
-    <figcaption><h3>فستان مشجر مطرز</h3><a class="btn order" data-model="فستان مشجر مطرز" href="https://wa.me/9640000000000?text=مرحباً، أريد طلب: فستان مشجر مطرز" target="_blank" rel="noopener">اطلبي هذا الموديل</a></figcaption>
-  </figure>
-  <figure>
-    <button class="zoom" type="button" aria-label="تكبير: فستان بني بأكمام منقوشة"><img src="photo_1_2026-12-27_21-02-03.jpg" alt="فستان بني بأكمام منقوشة" width="600" height="800" sizes="(min-width:800px) 250px, 46vw" loading="lazy" decoding="async"></button>
-    <figcaption><h3>فستان بني بأكمام منقوشة</h3><a class="btn order" data-model="فستان بني بأكمام منقوشة" href="https://wa.me/9640000000000?text=مرحباً، أريد طلب: فستان بني بأكمام منقوشة" target="_blank" rel="noopener">اطلبي هذا الموديل</a></figcaption>
-  </figure>
-  <figure>
-    <button class="zoom" type="button" aria-label="تكبير: فستان أسود مورد"><img src="photo_3_2026-12-27_21-02-03.jpg" alt="فستان أسود مورد" width="600" height="800" sizes="(min-width:800px) 250px, 46vw" loading="lazy" decoding="async"></button>
-    <figcaption><h3>فستان أسود مورد</h3><a class="btn order" data-model="فستان أسود مورد" href="https://wa.me/9640000000000?text=مرحباً، أريد طلب: فستان أسود مورد" target="_blank" rel="noopener">اطلبي هذا الموديل</a></figcaption>
-  </figure>
-  <figure>
-    <button class="zoom" type="button" aria-label="تكبير: فستان بنقشة النمر"><img src="photo_7_2026-12-27_21-02-03.jpg" alt="فستان بنقشة النمر" width="600" height="800" sizes="(min-width:800px) 250px, 46vw" loading="lazy" decoding="async"></button>
-    <figcaption><h3>فستان بنقشة النمر</h3><a class="btn order" data-model="فستان بنقشة النمر" href="https://wa.me/9640000000000?text=مرحباً، أريد طلب: فستان بنقشة النمر" target="_blank" rel="noopener">اطلبي هذا الموديل</a></figcaption>
-  </figure>
-  <figure>
-    <button class="zoom" type="button" aria-label="تكبير: فستان لف بورود ذهبية"><img src="photo_5_2026-12-27_21-02-03.jpg" alt="فستان لف بورود ذهبية" width="600" height="800" sizes="(min-width:800px) 250px, 46vw" loading="lazy" decoding="async"></button>
-    <figcaption><h3>فستان لف بورود ذهبية</h3><a class="btn order" data-model="فستان لف بورود ذهبية" href="https://wa.me/9640000000000?text=مرحباً، أريد طلب: فستان لف بورود ذهبية" target="_blank" rel="noopener">اطلبي هذا الموديل</a></figcaption>
-  </figure>
-  <div class="custom"><h3>عندكِ تصميم خاص؟</h3><a class="btn order" data-model="تصميم خاص" href="https://wa.me/9640000000000?text=مرحباً، أريد تفصيل تصميم خاص" target="_blank" rel="noopener">أرسلي تصميمكِ</a></div>
-</div>
+  <h2>من أعمالنا</h2>
+  <div class="gallery"></div>
 </section>
 
 <section id="order">
-<h2>جهّزي طلبكِ في دقيقة</h2>
-<ol class="steps"><li>املئي النموذج</li><li>أرسليه عبر واتساب</li><li>نتفق على القماش والسعر والموعد</li></ol>
-<br>
-<form class="card">
-  <label class="full">الموديل<select name="الموديل">
-    <option>فستان عنابي منقط</option>
-    <option>فستان أزرق بياقة دانتيل</option>
-    <option>فستان مشجر مطرز</option>
-    <option>فستان بني بأكمام منقوشة</option>
-    <option>فستان أسود مورد</option>
-    <option>فستان بنقشة النمر</option>
-    <option>فستان لف بورود ذهبية</option>
-    <option>تصميم خاص</option>
-  </select></label>
-  <label class="full">اسمكِ<input name="الاسم" required autocomplete="name"></label>
-  <label>محيط الصدر (سم)<input name="محيط الصدر" type="number" inputmode="decimal" min="20" max="220"></label>
-  <label>محيط الخصر (سم)<input name="محيط الخصر" type="number" inputmode="decimal" min="20" max="220"></label>
-  <label>محيط الورك (سم)<input name="محيط الورك" type="number" inputmode="decimal" min="20" max="220"></label>
-  <label>طول الفستان (سم)<input name="طول الفستان" type="number" inputmode="decimal" min="20" max="220"></label>
-  <label class="full">متى تحتاجين الفستان؟<input name="الموعد المطلوب" type="date"></label>
-  <label class="full">ملاحظات (اللون، القماش، التعديلات)<textarea name="ملاحظات" rows="3"></textarea></label>
-  <p class="full">المقاسات اختيارية، ويمكننا الاتفاق عليها لاحقاً. إذا كان لديكِ صورة تصميم فأرفقيها في المحادثة.</p>
-  <button class="btn full">إرسال الطلب عبر واتساب</button>
-</form>
+  <h2>جهّزي طلبكِ في دقيقة</h2>
+  <ol class="center"><li>املئي النموذج</li><li>أرسليه عبر واتساب</li><li>نتفق على القماش والسعر والموعد</li></ol>
+  <form>
+    <img id="preview" class="full" alt="" hidden>
+    <label class="full">الموديل<select name="الموديل"></select></label>
+    <label>اسمكِ<input name="الاسم" required autocomplete="name"></label>
+    <label>المحافظة<input name="المحافظة" autocomplete="address-level1"></label>
+    <details class="full"><summary>كيف آخذ مقاساتي؟</summary>
+      <p>استخدمي شريط القياس فوق ملابس خفيفة دون شدّه.<br>الصدر: حول أعرض جزء.<br>الخصر: حول أضيق جزء فوق السرّة.<br>الورك: حول أعرض جزء.<br>الطول: من أعلى الكتف إلى حيث تريدين نهاية الفستان.</p>
+    </details>
+    <label>محيط الصدر (سم)<input name="محيط الصدر" class="num" inputmode="decimal"></label>
+    <label>محيط الخصر (سم)<input name="محيط الخصر" class="num" inputmode="decimal"></label>
+    <label>محيط الورك (سم)<input name="محيط الورك" class="num" inputmode="decimal"></label>
+    <label>طول الفستان (سم)<input name="طول الفستان" class="num" inputmode="decimal"></label>
+    <label class="full">متى تحتاجين الفستان؟<input name="الموعد المطلوب" type="date"></label>
+    <label class="full">ملاحظات (اللون، القماش، التعديلات)<textarea name="ملاحظات" rows="3"></textarea></label>
+    <p class="full">المقاسات اختيارية. إذا كان لديكِ صورة تصميم فأرفقيها في المحادثة.</p>
+    <button class="btn full">إرسال الطلب عبر واتساب</button>
+  </form>
+</section>
+
+<section id="about" hidden><h2>من نحن</h2><div class="center"></div></section>
+<section id="reviews" hidden><h2>آراء زبوناتنا</h2><div class="center"></div></section>
+
+<section id="faq">
+  <h2>أسئلة شائعة</h2>
+  <details><summary>هل يوجد عربون؟</summary><p>اسألينا عبر واتساب عند الاتفاق على الطلب.</p></details>
+  <details><summary>من يوفر القماش؟</summary><p>نتفق على القماش معكِ قبل البدء.</p></details>
+  <details><summary>هل يمكن التعديل بعد الاستلام؟</summary><p>اسألينا عن تفاصيل التعديل قبل تأكيد الطلب.</p></details>
+  <details><summary>كم يستغرق التفصيل وهل يوجد توصيل؟</summary><p id="delivery">نحدد الموعد وطريقة الاستلام معكِ حسب الموديل.</p></details>
 </section>
 </main>
 
 <footer>خياطة المسك © <span id="year">2026</span></footer>
-<a class="btn float" href="https://wa.me/9640000000000?text=مرحباً، أريد الاستفسار عن التفصيل" target="_blank" rel="noopener">واتساب</a>
-<dialog aria-label="عرض الصورة"><img src="data:," alt=""><button class="btn light" type="button" id="pick">اطلبي هذا الموديل</button> <button class="btn" type="button" id="close">إغلاق</button></dialog>
+<a class="btn float" data-msg="مرحباً، أريد الاستفسار عن التفصيل" target="_blank" rel="noopener">واتساب</a>
+<dialog aria-label="عرض الصورة"><img src="data:," alt="">
+  <div class="actions"><button class="btn" type="button" id="prev">السابق</button><button class="btn" type="button" id="next">التالي</button><button class="btn light" type="button" id="pick">اطلبي هذا الموديل</button><button class="btn" type="button" id="close">إغلاق</button></div>
+</dialog>
 
 <script>
-const PHONE="9640000000000";
+// ===== عدّلي معلوماتكِ هنا فقط (الحقل الفارغ لا يظهر) =====
+const INFO={
+  phone:"9640000000000",   // رقم الواتساب الحقيقي بدون + أو أصفار دولية
+  about:"", address:"", hours:"",
+  instagram:"", tiktok:"", // الروابط الكاملة
+  delivery:""              // مثال الصيغة: مدة التفصيل وأجور التوصيل
+};
+// آراء حقيقية فقط: {name:"", text:""}
+const REVIEWS=[];
+// price فارغ = لا يظهر السعر
+const MODELS=[
+  {name:"فستان عنابي منقط",img:2,price:""},
+  {name:"فستان أزرق بياقة دانتيل",img:4,price:""},
+  {name:"فستان مشجر مطرز",img:6,price:""},
+  {name:"فستان بني بأكمام منقوشة",img:1,price:""},
+  {name:"فستان أسود مورد",img:3,price:""},
+  {name:"فستان بنقشة النمر",img:7,price:""},
+  {name:"فستان لف بورود ذهبية",img:5,price:""}
+];
+// =========================================================
 const $=s=>document.querySelector(s), box=$("dialog"), big=$("dialog img"), form=$("form");
-let current="";
+const src=m=>`photo_${m.img}_2026-12-27_21-02-03.jpg`;
+const wa=t=>`https://wa.me/${INFO.phone}?text=${encodeURIComponent(t)}`;
+const el=(tag,text,parent)=>{const n=document.createElement(tag);n.textContent=text;parent.append(n);return n};
+let current=0;
 
-function choose(model){
-  form.elements["الموديل"].value=model;
-  $("#order").scrollIntoView();
-  form.elements["الاسم"].focus({preventScroll:true});
+$(".gallery").innerHTML=MODELS.map((m,i)=>`<figure>
+<button class="zoom" type="button" data-i="${i}" aria-label="تكبير: ${m.name}"><img src="${src(m)}" alt="${m.name}" width="600" height="800" loading="lazy" decoding="async"></button>
+<figcaption><h3>${m.name}</h3>${m.price?`<p>يبدأ من ${m.price}</p>`:""}<a class="btn order" data-model="${m.name}" href="${wa("مرحباً، أريد طلب: "+m.name)}">اطلبي هذا الموديل</a></figcaption></figure>`).join("")
++`<div class="custom"><h3>عندكِ تصميم خاص؟</h3><a class="btn order" data-model="تصميم خاص" href="${wa("مرحباً، أريد تفصيل تصميم خاص")}">أرسلي تصميمكِ</a></div>`;
+
+const select=form.elements["الموديل"];
+[...MODELS.map(m=>m.name),"تصميم خاص"].forEach(n=>el("option",n,select));
+document.querySelectorAll("[data-msg]").forEach(a=>a.href=wa(a.dataset.msg));
+
+// المعلومات والآراء
+const about=$("#about div");
+[INFO.about,INFO.address,INFO.hours].filter(Boolean).forEach(t=>el("p",t,about));
+[["إنستغرام",INFO.instagram],["تيك توك",INFO.tiktok]].forEach(([t,u])=>{
+  if(u){const a=el("a",t,about);a.href=u;a.className="btn";a.rel="noopener";a.target="_blank";}
+});
+$("#about").hidden=!about.children.length;
+REVIEWS.forEach(r=>el("p",`«${r.text}» ${r.name}`,$("#reviews div")));
+$("#reviews").hidden=!REVIEWS.length;
+if(INFO.delivery)$("#delivery").textContent=INFO.delivery;
+
+// بيانات محركات البحث
+if(INFO.address&&!/^9640+$/.test(INFO.phone)){
+  const s=el("script",JSON.stringify({"@context":"https://schema.org","@type":"LocalBusiness",name:"خياطة المسك",telephone:"+"+INFO.phone,address:INFO.address}),document.head);
+  s.type="application/ld+json";
 }
 
+// المسودة
+const KEY="misk-order";
+function preview(){
+  const m=MODELS.find(m=>m.name===select.value), p=$("#preview");
+  p.hidden=!m;
+  if(m){p.src=src(m);p.alt=m.name;}
+}
+function save(){
+  try{localStorage.setItem(KEY,JSON.stringify(Object.fromEntries(new FormData(form))))}catch{}
+}
+try{
+  const d=JSON.parse(localStorage.getItem(KEY))||{};
+  for(const k in d)if(form.elements[k]&&d[k])form.elements[k].value=d[k];
+}catch{}
+preview();
+form.addEventListener("input",e=>{e.target.setCustomValidity("");save();preview();});
+
+function choose(model){
+  select.value=model;preview();save();
+  $("#order").scrollIntoView();
+}
+
+// التكبير والتنقل
+function show(i){
+  current=(i+MODELS.length)%MODELS.length;
+  big.src=src(MODELS[current]);
+  big.alt=MODELS[current].name;
+}
 document.addEventListener("click",e=>{
   const order=e.target.closest(".order"), zoom=e.target.closest(".zoom");
   if(order){e.preventDefault();choose(order.dataset.model);}
-  if(zoom){
-    const img=zoom.querySelector("img");
-    current=big.alt=img.alt;
-    big.src=img.getAttribute("src");
-    box.showModal();
-  }
+  if(zoom){show(+zoom.dataset.i);box.showModal();}
   if(e.target===box||e.target.id==="close")box.close();
-  if(e.target.id==="pick"){box.close();choose(current);}
+  if(e.target.id==="next")show(current+1);
+  if(e.target.id==="prev")show(current-1);
+  if(e.target.id==="pick"){box.close();choose(MODELS[current].name);}
+});
+box.addEventListener("keydown",e=>{
+  if(e.key==="ArrowLeft")show(current+1);
+  if(e.key==="ArrowRight")show(current-1);
+});
+let startX=0;
+big.addEventListener("touchstart",e=>startX=e.touches[0].clientX,{passive:true});
+big.addEventListener("touchend",e=>{
+  const dx=e.changedTouches[0].clientX-startX;
+  if(Math.abs(dx)>50)show(current+(dx>0?1:-1));
 });
 
-form.elements["الموعد المطلوب"].min=new Date().toLocaleDateString("en-CA");
+// الإرسال
+const toEn=s=>s.replace(/[٠-٩۰-۹]/g,d=>d.charCodeAt(0)&15).replace(/[٫,]/g,".");
+const date=form.elements["الموعد المطلوب"];
+date.min=new Date().toLocaleDateString("en-CA");
+if(date.value&&date.value<date.min)date.value="";
 
 form.addEventListener("submit",e=>{
   e.preventDefault();
+  for(const input of form.querySelectorAll(".num")){
+    const v=toEn(input.value.trim()), n=Number(v);
+    input.value=v;
+    input.setCustomValidity(v&&!(n>=20&&n<=220)?"اكتبي رقماً بين 20 و220":"");
+  }
+  if(!form.reportValidity())return;
+  save();
   const lines=[...new FormData(form)].filter(([,v])=>v.trim()).map(([k,v])=>k+": "+v);
-  location.href="https://wa.me/"+PHONE+"?text="+encodeURIComponent("طلب جديد من الموقع\n"+lines.join("\n"));
+  window.open(wa("طلب جديد من الموقع\n"+lines.join("\n")),"_blank","noopener");
 });
 
 $("#year").textContent=new Date().getFullYear();
